@@ -1,0 +1,21 @@
+server:
+  port: 8083
+
+order:
+  service:
+    base-url: http://localhost:8082
+
+customer:
+  service:
+    base-url: http://localhost:8081
+
+ai:
+  dataset-path: classpath:data/orders-dataset.json
+  # Optional if using local Ollama (http://localhost:11434) or an API key:
+  ollama-url: http://localhost:11434
+  ollama-model: llama3.2
+
+eureka:
+  client:
+    service-url:
+      defaultZone: http://localhost:8761/eureka

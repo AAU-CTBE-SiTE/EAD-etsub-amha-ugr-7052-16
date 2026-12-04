@@ -1,0 +1,5 @@
+[
+  { "customerId": "101", "customerName": "Customer 101", "item": "MacBook Air" },
+  { "customerId": "101", "customerName": "Customer 101", "item": "iPhone 16" },
+  { "customerId": "102", "customerName": "Customer 102", "item": "Samsung 29" }
+]

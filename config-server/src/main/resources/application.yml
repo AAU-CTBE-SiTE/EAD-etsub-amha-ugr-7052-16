@@ -1,0 +1,12 @@
+server:
+  port: 8888
+
+spring:
+  application:
+    name: config-server
+  cloud:
+    config:
+      server:
+        git:
+          uri: file:///D:/EAD-etsub-amha-ugr-7052-16-lab-9%20(1)/EAD-etsub-amha-ugr-7052-16-lab-9/config-repo
+          default-label: master
